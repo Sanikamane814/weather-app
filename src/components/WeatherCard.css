@@ -1,0 +1,351 @@
+/* WeatherCard.css */
+.weather-card {
+  max-width: 500px;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.weather-card.dark {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  color: #f1f5f9;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.weather-card.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.weather-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 16px 0 16px;
+}
+
+.city-name {
+  font-weight: 700 !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.weather-alerts {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border-bottom: 1px solid #f59e0b;
+}
+
+.dark .weather-alerts {
+  background: linear-gradient(135deg, #7c2d12 0%, #9a3412 100%);
+  color: white;
+}
+
+.weather-alert {
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 4px 0;
+}
+
+.weather-image {
+  filter: brightness(0.9);
+  transition: filter 0.3s ease;
+}
+
+.weather-card:hover .weather-image {
+  filter: brightness(1);
+}
+
+.last-updated {
+  opacity: 0.7;
+  font-size: 0.8rem !important;
+  text-align: center;
+  margin-bottom: 16px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.location-coords {
+  font-size: 0.7rem;
+  opacity: 0.6;
+}
+
+.temperature-section {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.main-temp {
+  font-weight: 300 !important;
+  margin-bottom: 8px !important;
+  background: linear-gradient(135deg, #3b82f6, #ef4444);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.weather-desc {
+  opacity: 0.9;
+  text-transform: capitalize;
+  margin-bottom: 8px !important;
+}
+
+.temp-minmax {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.unit-toggle {
+  margin: 15px 0;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.dark .unit-toggle {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.unit-toggle label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.settings-panel {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 16px;
+  border-radius: 12px;
+  margin: 16px 0;
+  animation: slideDown 0.3s ease-out;
+}
+
+.dark .settings-panel {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.setting-item {
+  margin-bottom: 12px;
+}
+
+.setting-item label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.weather-info {
+  margin-top: 20px;
+}
+
+.basic-info {
+  line-height: 2;
+  margin-bottom: 16px;
+}
+
+.wind-direction {
+  font-size: 0.8em;
+  opacity: 0.7;
+  margin-left: 4px;
+}
+
+.detailed-info {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 16px;
+  line-height: 2;
+  animation: slideDown 0.3s ease-out;
+}
+
+.dark .detailed-info {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.details-toggle {
+  margin: 10px 0 !important;
+  border-radius: 8px !important;
+}
+
+.forecast-preview {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.dark .forecast-preview {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.forecast-title {
+  margin-bottom: 12px !important;
+  text-align: center;
+}
+
+.forecast-items {
+  display: flex;
+  justify-content: space-around;
+  gap: 8px;
+}
+
+.forecast-item {
+  text-align: center;
+  padding: 12px 8px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  flex: 1;
+  transition: transform 0.2s ease;
+}
+
+.forecast-item:hover {
+  transform: translateY(-2px);
+}
+
+.dark .forecast-item {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.forecast-day {
+  font-weight: 600 !important;
+  margin-bottom: 4px !important;
+}
+
+.forecast-emoji {
+  font-size: 1.5rem !important;
+  margin: 4px 0 !important;
+}
+
+.forecast-temp {
+  font-weight: bold !important;
+  margin-top: 4px !important;
+}
+
+.weather-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  gap: 8px;
+}
+
+.dark .weather-stats {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.stat-item {
+  text-align: center;
+  flex: 1;
+}
+
+.stat-value {
+  font-weight: bold !important;
+  font-size: 1.1rem !important;
+  margin-top: 4px !important;
+}
+
+.feels-hot {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+.feels-cold {
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spinning {
+  animation: spin 1s linear infinite;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .weather-card {
+    margin: 10px;
+    border-radius: 16px;
+  }
+  
+  .weather-card-header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  
+  .header-actions {
+    align-self: flex-end;
+  }
+  
+  .forecast-items {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .weather-stats {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .main-temp {
+    font-size: 2.5rem !important;
+  }
+  
+  .last-updated {
+    font-size: 0.7rem !important;
+  }
+}

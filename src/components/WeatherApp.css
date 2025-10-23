@@ -1,0 +1,21 @@
+.app-container {
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .weather-app {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+  }
+  
+
+
+
+  

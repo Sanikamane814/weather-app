@@ -1,0 +1,16 @@
+/* src/components/SearchBox.css */
+
+ .search-form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+  }
+  
+  .error-msg {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+  }
+   
